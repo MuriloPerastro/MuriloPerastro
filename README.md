@@ -1,134 +1,158 @@
 
-<!-- BANNER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:21143D,100:542D91&height=180&section=header&text=Murilo%20Perastro&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=BACKEND%20DEVELOPER%20IN%20PROGRESS&descSize=13&descAlignY=65&animation=fadeIn" />
-
-<a href="https://linkedin.com/in/murilo-perastro/">
-  <img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=A78BFA"/>
-</a>
-<a href="mailto:muriloperastro@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=A78BFA"/>
-</a>
-<a href="https://github.com/MuriloPerastro">
-  <img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=A78BFA"/>
-</a>
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3B0A14,100:721C2C&height=190&section=header&text=Murilo%20Perastro&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=BACKEND%20DEVELOPER%20IN%20PROGRESS&descSize=13&descAlignY=63&animation=fadeIn" />
 
 <br/>
 
-<!-- APRESENTAÇÃO -->
-## `01` Sobre mim
+<a href="https://linkedin.com/in/murilo-perastro/">
+<img src="https://img.shields.io/badge/LinkedIn-3B0A14?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:muriloperastro@gmail.com">
+<img src="https://img.shields.io/badge/Email-3B0A14?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/MuriloPerastro">
+<img src="https://img.shields.io/badge/GitHub-3B0A14?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### Desenvolvedor em formação | Java Backend
+
+Estudante de Análise e Desenvolvimento de Sistemas, atualmente no 4º semestre, com foco em desenvolvimento backend, construção de APIs e banco de dados.
+
+Busco transformar conhecimentos em soluções práticas, desenvolvendo projetos próprios e aprimorando continuamente minhas habilidades em engenharia de software.
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=3B0A14&height=2&section=header&width=80%" />
+
+### `01` | SOBRE MIM
+
+</div>
 
 ```java
 public class MuriloPerastro {
 
     String area = "Backend Development";
-    String education = "Análise e Desenvolvimento de Sistemas";
-    String focus = "Java & Spring Boot";
+    String linguagem = "Java";
+    String framework = "Spring Boot";
+    String objetivo = "Desenvolvedor Backend Júnior";
 
-    String[] interests = {
-        "Desenvolvimento de Software",
-        "Arquitetura de Sistemas",
+    String[] interesses = {
+        "Desenvolvimento de APIs REST",
+        "Arquitetura de Software",
         "Banco de Dados",
-        "APIs REST"
+        "Engenharia de Software"
     };
-
-    String status = "Sempre aprendendo e construindo.";
 }
 ```
 
-Sou estudante de Análise e Desenvolvimento de Sistemas, atualmente no 4º semestre, com foco no desenvolvimento backend.
+<div align="center">
 
-Tenho experiência prática com programação e desenvolvimento de projetos próprios, buscando aprimorar minhas habilidades em Java, construção de APIs, integração com bancos de dados e arquitetura de software.
-
-Atualmente, estou aprofundando meus conhecimentos no ecossistema Spring e desenvolvendo soluções que conectam tecnologia e necessidades reais.
-
-<br/>
-
-<!-- TECNOLOGIAS -->
-## `02` Tecnologias e ferramentas
+### `02` | TECNOLOGIAS
 
 **Linguagens**
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,javascript,typescript&theme=dark" />
-</div>
+<img src="https://skillicons.dev/icons?i=java,python,javascript,typescript&theme=dark" />
 
-**Backend e frameworks**
+<br/>
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=spring,flask&theme=dark" />
-</div>
+**Backend e Frameworks**
 
-**Banco de dados**
+<img src="https://skillicons.dev/icons?i=spring,flask&theme=dark" />
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" />
-</div>
+<br/>
+
+**Banco de Dados**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase&theme=dark" />
+
+<br/>
 
 **Ferramentas**
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea&theme=dark" />
+
+<br/><br/>
+
+### `03` | PROJETOS
+
 </div>
 
-<br/>
+<table align="center">
+<tr>
+<td align="center" width="50%">
 
-<!-- PROJETOS -->
-## `03` Projetos em destaque
+### SISMIGRA
 
-Projetos desenvolvidos durante minha trajetória de aprendizado e prática.
+Análise de dados migratórios, tratamento de informações e dashboards para exploração de indicadores.
 
-### SISMIGRA — Análise de dados migratórios
+<a href="https://github.com/MuriloPerastro/Imigracao-SISMIGRA">
+<img src="https://img.shields.io/badge/Visualizar%20Projeto-721C2C?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-Projeto de análise de dados sobre registros migratórios, com tratamento de informações e desenvolvimento de dashboards para exploração de indicadores.
+</td>
+<td align="center" width="50%">
 
-[![Repositório](https://img.shields.io/badge/VER_REPOSITÓRIO-21143D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MuriloPerastro/Imigracao-SISMIGRA)
+### AgendaCorte
 
-### AgendaCorte — Sistema de agendamento
+Sistema de agendamento para salão de beleza, com chatbot, Flask e integração com Supabase.
 
-Aplicação de atendimento automatizado para salão de beleza, com chatbot, integração com Supabase e gerenciamento de agendamentos.
+**Python · Flask · Supabase**
 
-### PerastroLib — Sistema de biblioteca
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
 
-Projeto de gerenciamento de biblioteca escolar, utilizando Java e o ecossistema Spring Boot.
+### PerastroLib
 
-### Dadonho — Bot para Discord
+Sistema de gerenciamento de biblioteca escolar com foco em desenvolvimento backend.
 
-Bot desenvolvido com JavaScript e Discord.js, com sistema de rolagem de dados, rankings e funcionalidades configuráveis por servidor.
+**Java · Spring Boot · PostgreSQL**
 
-<br/>
+</td>
+<td align="center" width="50%">
 
-<!-- ESTUDOS -->
-## `04` Atualmente estudando
+### Dadonho
 
-- Java e programação orientada a objetos.
-- Spring Boot e desenvolvimento de APIs REST.
-- JPA, Hibernate e integração com bancos relacionais.
-- SQL e modelagem de bancos de dados.
-- Git, GitHub e boas práticas de desenvolvimento.
+Bot para Discord com rolagem de dados, rankings e configurações por servidor.
 
-<br/>
+**JavaScript · Node.js · Discord.js**
 
-<!-- CONTATO -->
-## `05` Vamos nos conectar?
-
-Estou aberto a oportunidades de estágio e posições de Desenvolvedor Backend Júnior, especialmente no ecossistema Java.
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<a href="mailto:muriloperastro@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-muriloperastro%40gmail.com-21143D?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<br/>
 
-<a href="https://linkedin.com/in/murilo-perastro/">
-  <img src="https://img.shields.io/badge/LINKEDIN-Murilo%20Perastro-21143D?style=for-the-badge&logo=linkedin&logoColor=white"/>
+### `04` | ESTUDOS ATUAIS
+
+<img src="https://img.shields.io/badge/Java-721C2C?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-721C2C?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-721C2C?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/JPA%20%2F%20Hibernate-721C2C?style=flat-square&logo=hibernate&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-721C2C?style=flat-square&logo=git&logoColor=white"/>
+
+<br/><br/>
+
+Atualmente aprofundando conhecimentos em Java, Spring Boot, APIs REST, persistência de dados e arquitetura de software.
+
+<br/>
+
+### `05` | CONTATO
+
+Aberto a oportunidades de estágio e Desenvolvedor Backend Júnior.
+
+<a href="mailto:muriloperastro@gmail.com">
+<img src="https://img.shields.io/badge/Entre%20em%20contato-721C2C?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:542D91,50:21143D,100:0D1117&height=90&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:721C2C,50:3B0A14,100:0D1117&height=100&section=footer"/>
 
 </div>
