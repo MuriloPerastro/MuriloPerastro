@@ -1,31 +1,24 @@
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3B0A14,100:721C2C&height=190&section=header&text=Murilo%20Perastro&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=BACKEND%20DEVELOPER%20IN%20PROGRESS&descSize=13&descAlignY=63&animation=fadeIn" />
+<img width="100%" alt="Murilo Perastro, Backend Developer in Progress" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3B0A14,100:721C2C&height=190&section=header&text=Murilo%20Perastro&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=BACKEND%20DEVELOPER%20IN%20PROGRESS&descSize=13&descAlignY=63&animation=fadeIn" />
 
 <br/>
 
-<a href="https://linkedin.com/in/murilo-perastro/">
-<img src="https://img.shields.io/badge/LinkedIn-3B0A14?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/muriloperastro/">
+<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-3B0A14?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:muriloperastro@gmail.com">
-<img src="https://img.shields.io/badge/Email-3B0A14?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/MuriloPerastro">
-<img src="https://img.shields.io/badge/GitHub-3B0A14?style=for-the-badge&logo=github&logoColor=white"/>
+<img alt="E-mail" src="https://img.shields.io/badge/Email-3B0A14?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### Desenvolvedor em formação | Java Backend
+### Desenvolvedor Java em formação
 
-Estudante de Análise e Desenvolvimento de Sistemas, atualmente no 4º semestre, com foco em desenvolvimento backend, construção de APIs e banco de dados.
-
-Busco transformar conhecimentos em soluções práticas, desenvolvendo projetos próprios e aprimorando continuamente minhas habilidades em engenharia de software.
+Estudante de Análise e Desenvolvimento de Sistemas e de Banco de Dados/BI.
+Criei um sistema de biblioteca que hoje é usado numa escola pública da Bahia e agora construo uma API REST em Java com Spring Boot.
 
 <br/>
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=3B0A14&height=2&section=header&width=80%" />
 
 ### `01` | SOBRE MIM
 
@@ -34,17 +27,11 @@ Busco transformar conhecimentos em soluções práticas, desenvolvendo projetos 
 ```java
 public class MuriloPerastro {
 
-    String area = "Backend Development";
-    String linguagem = "Java";
-    String framework = "Spring Boot";
-    String objetivo = "Desenvolvedor Backend Júnior";
-
-    String[] interesses = {
-        "Desenvolvimento de APIs REST",
-        "Arquitetura de Software",
-        "Banco de Dados",
-        "Engenharia de Software"
-    };
+    String foco = "Java back end";
+    String emProducao = "PerastroLib (React + Electron), em uso numa escola pública";
+    String construindoAgora = "API REST com Spring Boot, JPA e PostgreSQL";
+    String objetivo = "Vaga júnior ou estágio em desenvolvimento back end";
+    String localizacao = "Bahia, Brasil";
 }
 ```
 
@@ -52,27 +39,27 @@ public class MuriloPerastro {
 
 ### `02` | TECNOLOGIAS
 
-**Linguagens**
+**Uso nos projetos**
 
-<img src="https://skillicons.dev/icons?i=java,python,javascript,typescript&theme=dark" />
-
-<br/>
-
-**Backend e Frameworks**
-
-<img src="https://skillicons.dev/icons?i=spring,flask&theme=dark" />
+<img alt="Java, JavaScript, Python, React, Flask" src="https://skillicons.dev/icons?i=java,javascript,python,react,flask&theme=dark" />
 
 <br/>
 
-**Banco de Dados**
+**Bancos de dados**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase&theme=dark" />
+<img alt="PostgreSQL, MySQL, Supabase" src="https://skillicons.dev/icons?i=postgres,mysql,supabase&theme=dark" />
+
+<br/>
+
+**Aprendendo (projeto em andamento)**
+
+<img alt="Spring Boot" src="https://skillicons.dev/icons?i=spring&theme=dark" />
 
 <br/>
 
 **Ferramentas**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea&theme=dark" />
+<img alt="Git, GitHub, IntelliJ" src="https://skillicons.dev/icons?i=git,github,idea&theme=dark" />
 
 <br/><br/>
 
@@ -84,42 +71,56 @@ public class MuriloPerastro {
 <tr>
 <td align="center" width="50%">
 
-### SISMIGRA
+### PerastroLib
 
-Análise de dados migratórios, tratamento de informações e dashboards para exploração de indicadores.
+Sistema de gestão de biblioteca escolar, **implantado em novembro de 2026** no Colégio Edivaldo Machado Boaventura (Barra do Mendes, BA), com backup embutido e instalador para Windows.
 
-<a href="https://github.com/MuriloPerastro/Imigracao-SISMIGRA">
-<img src="https://img.shields.io/badge/Visualizar%20Projeto-721C2C?style=for-the-badge&logo=github&logoColor=white"/>
+**React · JavaScript · Electron**
+
+<a href="https://github.com/MuriloPerastro/PerastroLib">
+<img alt="Ver PerastroLib" src="https://img.shields.io/badge/Visualizar%20Projeto-721C2C?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
 <td align="center" width="50%">
 
-### AgendaCorte
+### API de Finanças Pessoais 🚧
 
-Sistema de agendamento para salão de beleza, com chatbot, Flask e integração com Supabase.
+*Em andamento.* API REST para controle de receitas e despesas por categoria, com dashboard.
 
-**Python · Flask · Supabase**
+**Java · Spring Boot · JPA · PostgreSQL**
+
+<a href="https://github.com/MuriloPerastro/Payrastro">
+<img alt="Ver API de Finanças" src="https://img.shields.io/badge/Visualizar%20Projeto-721C2C?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
 
-### PerastroLib
+### AgendaCorte
 
-Sistema de gerenciamento de biblioteca escolar com foco em desenvolvimento backend.
+Agendamento para salão de beleza, com chatbot e integração com banco de dados.
 
-**Java · Spring Boot · PostgreSQL**
+**Python · Flask · Supabase**
+
+<a href="https://github.com/MuriloPerastro/-Chatbot-AgendaCorte">
+<img alt="Ver AgendaCorte" src="https://img.shields.io/badge/Visualizar%20Projeto-721C2C?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 <td align="center" width="50%">
 
-### Dadonho
+### SISMIGRA
 
-Bot para Discord com rolagem de dados, rankings e configurações por servidor.
+Análise de dados de migração, tratamento de informações e dashboards de indicadores.
 
-**JavaScript · Node.js · Discord.js**
+**Power BI · ETL · SQL**
+
+<a href="https://github.com/MuriloPerastro/Imigracao-SISMIGRA">
+<img alt="Ver SISMIGRA" src="https://img.shields.io/badge/Visualizar%20Projeto-721C2C?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
@@ -129,30 +130,16 @@ Bot para Discord com rolagem de dados, rankings e configurações por servidor.
 
 <br/>
 
-### `04` | ESTUDOS ATUAIS
+### `04` | CONTATO
 
-<img src="https://img.shields.io/badge/Java-721C2C?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Boot-721C2C?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-721C2C?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/JPA%20%2F%20Hibernate-721C2C?style=flat-square&logo=hibernate&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-721C2C?style=flat-square&logo=git&logoColor=white"/>
-
-<br/><br/>
-
-Atualmente aprofundando conhecimentos em Java, Spring Boot, APIs REST, persistência de dados e arquitetura de software.
-
-<br/>
-
-### `05` | CONTATO
-
-Aberto a oportunidades de estágio e Desenvolvedor Backend Júnior.
+Aberto a vagas de estágio e Desenvolvedor Backend Júnior.
 
 <a href="mailto:muriloperastro@gmail.com">
-<img src="https://img.shields.io/badge/Entre%20em%20contato-721C2C?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img alt="Entre em contato" src="https://img.shields.io/badge/Entre%20em%20contato-721C2C?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:721C2C,50:3B0A14,100:0D1117&height=100&section=footer"/>
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:721C2C,50:3B0A14,100:0D1117&height=100&section=footer"/>
 
 </div>
