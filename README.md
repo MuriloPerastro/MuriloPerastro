@@ -6,7 +6,7 @@
 
 <a href="https://www.linkedin.com/in/muriloperastro/">
 <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-3B0A14?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+</a>https://github.com/MuriloPerastro/MuriloPerastro/blob/main/README.md
 <a href="mailto:muriloperastro@gmail.com">
 <img alt="E-mail" src="https://img.shields.io/badge/Email-3B0A14?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
@@ -83,7 +83,7 @@ Sistema de gestão de biblioteca escolar, **implantado em novembro de 2026** no 
 
 </td>
 
-
+<tr>
 ### AgendaCorte
 
 Agendamento para salão de beleza, com chatbot e integração com banco de dados.
