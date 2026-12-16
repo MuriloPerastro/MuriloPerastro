@@ -25,25 +25,40 @@ Em uso real numa escola de Barra do Mendes (BA).
 
 <table align="center">
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="33%" align="center" valign="top">
+
+**[AgendaCorte](https://github.com/MuriloPerastro/-Chatbot-AgendaCorte)**
+<br/>
+Chatbot de agendamento para
+<br/>
+barbearias e salões.
+<br/>
+[Ver online](https://agendacorte-nine.vercel.app)
+
+<img src="https://img.shields.io/badge/Python-5B0A1E?style=flat-square&logo=python&logoColor=F5E6E8" />
+<img src="https://img.shields.io/badge/Supabase-722F37?style=flat-square&logo=supabase&logoColor=F5E6E8" />
+<img src="https://img.shields.io/badge/PostgreSQL-8B1E3F?style=flat-square&logo=postgresql&logoColor=F5E6E8" />
+
+</td>
+<td width="33%" align="center" valign="top">
 
 **[Dadonho](https://github.com/MuriloPerastro/Dadonho)**
 <br/>
-Bot de Discord com rolagem de dados,
+Bot de Discord com rolagem de
 <br/>
-giro diário de 1 a 1000 e ranking.
+dados, giro diário e ranking.
 
 <img src="https://img.shields.io/badge/Node.js-722F37?style=flat-square&logo=nodedotjs&logoColor=F5E6E8" />
 <img src="https://img.shields.io/badge/JavaScript-8B1E3F?style=flat-square&logo=javascript&logoColor=F5E6E8" />
 
 </td>
-<td width="50%" align="center" valign="top">
+<td width="33%" align="center" valign="top">
 
 **[SISMIGRA](https://github.com/MuriloPerastro/Imigracao-SISMIGRA)**
 <br/>
-Dashboard de BI com dados migratórios
+Dashboard de BI com dados
 <br/>
-do Brasil e pipeline de ETL.
+migratórios e pipeline de ETL.
 
 <img src="https://img.shields.io/badge/Power%20BI-5B0A1E?style=flat-square&logo=powerbi&logoColor=F5E6E8" />
 <img src="https://img.shields.io/badge/Power%20Query-722F37?style=flat-square&logoColor=F5E6E8" />
@@ -72,7 +87,9 @@ do Brasil e pipeline de ETL.
 <img src="https://img.shields.io/badge/Electron-8B1E3F?style=for-the-badge&logo=electron&logoColor=F5E6E8" />
 <img src="https://img.shields.io/badge/Vite-5B0A1E?style=for-the-badge&logo=vite&logoColor=F5E6E8" />
 <img src="https://img.shields.io/badge/MySQL-722F37?style=for-the-badge&logo=mysql&logoColor=F5E6E8" />
-<img src="https://img.shields.io/badge/Power%20BI-8B1E3F?style=for-the-badge&logo=powerbi&logoColor=F5E6E8" />
+<img src="https://img.shields.io/badge/PostgreSQL-8B1E3F?style=for-the-badge&logo=postgresql&logoColor=F5E6E8" />
+<img src="https://img.shields.io/badge/Supabase-5B0A1E?style=for-the-badge&logo=supabase&logoColor=F5E6E8" />
+<img src="https://img.shields.io/badge/Power%20BI-722F37?style=for-the-badge&logo=powerbi&logoColor=F5E6E8" />
 
 **Ferramentas**
 
