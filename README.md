@@ -1,148 +1,157 @@
-<div align="center">
-
-  <img width="100%" alt="Murilo Perastro, Backend Developer in Progress" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3B0A14,100:721C2C&height=190&section=header&text=Murilo%20Perastro&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=BACKEND%20DEVELOPER%20IN%20PROGRESS&descSize=13&descAlignY=63&animation=fadeIn" />
-
-  <br/>
-
-  <a href="https://www.linkedin.com/in/muriloperastro/">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-3B0A14?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:muriloperastro@gmail.com">
-    <img alt="E-mail" src="https://img.shields.io/badge/Email-3B0A14?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-
-  <br/><br/>
-
-  ### Desenvolvedor Java em formação
-
-  Estudante de Análise e Desenvolvimento de Sistemas e de Banco de Dados/BI.<br/>
-  Criei um sistema de biblioteca em produção numa escola pública da Bahia e hoje construo APIs REST em Java com Spring Boot.
-
-  <br/>
-
-  ### `01` | SOBRE MIM
-
-</div>
-
-```java
-public class MuriloPerastro {
-
-    String foco = "Java Back-end & APIs REST";
-    String emProducao = "PerastroLib (React + Neutralino/WebView2), em uso numa escola pública";
-    String construindoAgora = "API REST com Spring Boot, JPA e PostgreSQL";
-    String objetivo = "Vaga Júnior ou Estágio em Desenvolvimento Back-end";
-    String localizacao = "Bahia, Brasil";
-}
-```
+<!-- Paleta: #3B0A14 (vinho escuro) · #5B0A1E · #8B1E3F · #C2415D (acento) · #E8C5CB (texto claro) -->
 
 <div align="center">
 
-  <br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0610,50:5B0A1E,100:8B1E3F&height=230&section=header&text=Murilo%20Perastro&fontColor=F5E6E8&fontSize=54&fontAlignY=38&desc=Desenvolvedor%20em%20forma%C3%A7%C3%A3o%20%C2%B7%20Sistemas%20%C2%B7%20Dados%20%C2%B7%20Backend&descColor=E8C5CB&descSize=18&descAlignY=60&animation=fadeIn" alt="Murilo Perastro" />
 
-  ### `02` | TECNOLOGIAS
+<a href="https://github.com/MuriloPerastro">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=C2415D&center=true&vCenter=true&width=640&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Construindo+software+que+resolve+problemas+reais;Python+%C2%B7+Java+%C2%B7+React+%C2%B7+Electron+%C2%B7+Power+BI" alt="Typing SVG" />
+</a>
 
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <strong>Linguagens & Frameworks</strong><br/><br/>
-        <img alt="Java, JavaScript, Python, React, Flask" src="https://skillicons.dev" />
-      </td>
-      <td align="center" width="50%">
-        <strong>Bancos de Dados</strong><br/><br/>
-        <img alt="PostgreSQL, MySQL, Supabase" src="https://skillicons.dev/icons?i=postgres,mysql,supabase&theme=dark" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <strong>Em Foco (Estudos & APIs)</strong><br/><br/>
-        <img alt="Spring Boot, Node.js" src="https://skillicons.dev" />
-      </td>
-      <td align="center" width="50%">
-        <strong>Ferramentas & Ambiente</strong><br/><br/>
-        <img alt="Git, GitHub, IntelliJ" src="https://skillicons.dev/icons?i=git,github,idea&theme=dark" />
-      </td>
-    </tr>
-  </table>
+<br/><br/>
 
-  <br/>
-
-  ### `03` | PROJETOS
+<a href="mailto:muriloperastro@gmail.com"><img src="https://img.shields.io/badge/E--mail-5B0A1E?style=for-the-badge&logo=gmail&logoColor=F5E6E8" alt="E-mail" /></a>
+<a href="https://github.com/MuriloPerastro"><img src="https://img.shields.io/badge/GitHub-8B1E3F?style=for-the-badge&logo=github&logoColor=F5E6E8" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/SEU-PERFIL"><img src="https://img.shields.io/badge/LinkedIn-722F37?style=for-the-badge&logo=linkedin&logoColor=F5E6E8" alt="LinkedIn" /></a>
 
 </div>
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
+<br/>
 
-### 📚 PerastroLib
+## Sobre mim
 
-Sistema desktop de gestão de biblioteca escolar (**implantado em nov/2026** no Colégio Edivaldo Machado Boaventura, Barra do Mendes – BA), offline, com backup atômico e instalador leve (~1,8 MB).
+Sou um desenvolvedor em início de carreira, com cerca de **2 anos de estudos práticos**, cursando **Análise e Desenvolvimento de Sistemas** com foco em **Gestão de Dados**.
 
-**React · JavaScript · Neutralinojs · WebView2**
+Gosto de projetos que saem do papel e chegam em quem vai usar de verdade. Meu projeto mais importante até agora **está em uso real numa escola pública**, e foi construído a partir de entrevistas, visitas e feedback dos usuários.
+
+- **Python**: experiência intermediária (~1 ano de prática)
+- **Java**: foco principal de aprimoramento nos últimos meses
+- **Banco de dados**: modelagem e MySQL
+- **Agora**: consolidando arquitetura de software e aprofundando em backend
+
+<br/>
+
+## Projeto em destaque
+
+<div align="center">
 
 <a href="https://github.com/MuriloPerastro/PerastroLib">
-  <img alt="Ver PerastroLib" src="https://img.shields.io/badge/Visualizar%20Projeto-721C2C?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://raw.githubusercontent.com/MuriloPerastro/PerastroLib/main/public/assets/PerastoLibBanner.png" alt="PerastroLib" width="85%" />
 </a>
 
+### PerastroLib
+**Gestão de bibliotecas escolares: simples, gratuita e offline.**
+
+<img src="https://img.shields.io/badge/React-3B0A14?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Vite-5B0A1E?style=flat-square&logo=vite&logoColor=white" />
+<img src="https://img.shields.io/badge/Electron-722F37?style=flat-square&logo=electron&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-8B1E3F?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+<img src="https://img.shields.io/badge/Windows-A4243B?style=flat-square&logo=windows&logoColor=white" />
+
+<a href="https://github.com/MuriloPerastro/PerastroLib/releases/latest"><img src="https://img.shields.io/badge/Baixar%20para%20Windows-8B1E3F?style=for-the-badge" /></a>
+<a href="https://github.com/MuriloPerastro/PerastroLib"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-3B0A14?style=for-the-badge&logo=github" /></a>
+
+</div>
+
+Aplicativo desktop criado como **Projeto de Extensão Universitária** para a biblioteca do **Colégio Estadual de Tempo Integral Edivaldo Machado Boaventura**, em **Barra do Mendes – BA**, onde todo o controle era feito à mão, em cadernos.
+
+| | |
+|---|---|
+| **Problema** | Falta de padronização, pouca visibilidade sobre quais livros estavam disponíveis ou com quem estavam, controle falho de prazos e registros de extravios e danos |
+| **Solução** | Dashboard, acervo, cadastro de pessoas, empréstimos e devoluções, histórico, turmas e backup dos dados |
+| **Diferencial** | Funciona **100% offline**: os dados ficam no computador da escola, sem depender de internet |
+| **Impacto** | Pensado para uma comunidade de ~300 pessoas, mas configurável para qualquer escola ou biblioteca |
+| **Implantação** | Versão oficial e treinamento prático com a gestão escolar em **novembro de 2026** |
+
+> **Como foi feito:** entrevistas diagnósticas com a gestão e com um aluno, vistoria no espaço da biblioteca, desenvolvimento dos módulos, feedback direto da escola e ajustes até a versão final.
+
+<br/>
+
+## Outros projetos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Dadonho](https://github.com/MuriloPerastro/Dadonho)
+<img src="https://img.shields.io/badge/Discord%20Bot-5B0A1E?style=flat-square&logo=discord&logoColor=white" />
+<img src="https://img.shields.io/badge/Online%2024%2F7-8B1E3F?style=flat-square" />
+
+Bot de Discord para **rolagens de dados** no chat e para um **The 1000**: um giro diário de 1 a 1000.
+
+- Galeria de *figures* colecionáveis por jogador (`/ficha`)
+- Figures desbloqueadas por número sorteado ou por eventos raros
+- Bônus por cargo no servidor
+- Hospedado na nuvem, rodando 24/7
+
 </td>
-    <td align="center" width="50%">
+<td width="50%" valign="top">
 
-### 🎲 Dadonho
+### [SISMIGRA · Análise Migratória Brasileira](https://github.com/MuriloPerastro/Imigracao-SISMIGRA)
+<img src="https://img.shields.io/badge/Power%20BI-5B0A1E?style=flat-square&logo=powerbi&logoColor=F2C811" />
+<img src="https://img.shields.io/badge/ETL-8B1E3F?style=flat-square" />
+<img src="https://img.shields.io/badge/Business%20Intelligence-722F37?style=flat-square" />
 
-Bot para Discord integrado à API oficial, com rolagens de dados avançadas no chat, sorteio diário (*The 1000*) com bônus por cargo e álbum de figures colecionáveis.
+Dashboard de BI sobre dados migratórios do Brasil, feito na UC de **Análise de Dados**.
 
-**JavaScript · Node.js · Discord API**
-
-<a href="https://github.com">
-  <img alt="Ver Dadonho" src="https://img.shields.io/badge/Visualizar%20Projeto-721C2C?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-
-### ✂️ AgendaCorte
-
-Aplicação web com chatbot interativo para automatizar agendamentos, consultas de horários e cancelamentos em barbearias e salões de beleza.
-
-**Python · Flask · PostgreSQL · Supabase**
-
-<a href="https://github.com/MuriloPerastro/-Chatbot-AgendaCorte">
-  <img alt="Ver AgendaCorte" src="https://img.shields.io/badge/Visualizar%20Projeto-721C2C?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+- Análise por estados, regiões, países e continentes
+- Estoque atual, variações históricas e métricas de evasão
+- Transformação de bases brutas em estruturas analíticas
 
 </td>
-    <td align="center" width="50%">
-
-### 📊 SISMIGRA
-
-Pipeline de ETL e análise de dados migratórios do Brasil com consolidação de históricos mensais, enriquecimento geográfico e dashboard interativo.
-
-**Power BI · Power Query · ETL · SQL**
-
-<a href="https://github.com/MuriloPerastro/Imigracao-SISMIGRA">
-  <img alt="Ver SISMIGRA" src="https://img.shields.io/badge/Visualizar%20Projeto-721C2C?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-  </tr>
+</tr>
 </table>
+
+<br/>
+
+## Stack
 
 <div align="center">
 
-  <br/>
+<img src="https://img.shields.io/badge/Python-3B0A14?style=for-the-badge&logo=python&logoColor=F5E6E8" />
+<img src="https://img.shields.io/badge/Java-5B0A1E?style=for-the-badge&logo=openjdk&logoColor=F5E6E8" />
+<img src="https://img.shields.io/badge/JavaScript-722F37?style=for-the-badge&logo=javascript&logoColor=F5E6E8" />
+<img src="https://img.shields.io/badge/React-8B1E3F?style=for-the-badge&logo=react&logoColor=F5E6E8" />
+<img src="https://img.shields.io/badge/Electron-A4243B?style=for-the-badge&logo=electron&logoColor=F5E6E8" />
+<br/>
+<img src="https://img.shields.io/badge/Vite-3B0A14?style=for-the-badge&logo=vite&logoColor=F5E6E8" />
+<img src="https://img.shields.io/badge/MySQL-5B0A1E?style=for-the-badge&logo=mysql&logoColor=F5E6E8" />
+<img src="https://img.shields.io/badge/Power%20BI-722F37?style=for-the-badge&logo=powerbi&logoColor=F5E6E8" />
+<img src="https://img.shields.io/badge/Git-8B1E3F?style=for-the-badge&logo=git&logoColor=F5E6E8" />
+<img src="https://img.shields.io/badge/GitHub-A4243B?style=for-the-badge&logo=github&logoColor=F5E6E8" />
 
-  ### `04` | CONTATO
+</div>
 
-  Aberto a oportunidades de **Estágio** ou **Desenvolvedor Back-end Júnior**.
+<br/>
 
-  <a href="mailto:muriloperastro@gmail.com">
-    <img alt="Entre em contato" src="https://img.shields.io/badge/Entre%20em%20contato-721C2C?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+## GitHub stats
 
-  <br/><br/>
+<div align="center">
 
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:721C2C,50:3B0A14,100:0D1117&height=100&section=footer"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=MuriloPerastro&show_icons=true&hide_border=false&border_color=5B0A1E&bg_color=1A0A0F&title_color=C2415D&text_color=E8C5CB&icon_color=8B1E3F&ring_color=C2415D&border_radius=12" alt="Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuriloPerastro&layout=compact&hide_border=false&border_color=5B0A1E&bg_color=1A0A0F&title_color=C2415D&text_color=E8C5CB&border_radius=12" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=MuriloPerastro&background=1A0A0F&border=5B0A1E&stroke=5B0A1E&ring=C2415D&fire=C2415D&currStreakNum=E8C5CB&sideNums=E8C5CB&currStreakLabel=C2415D&sideLabels=C2415D&dates=9A6B73&borderRadius=12" alt="Streak" />
+
+</div>
+
+<br/>
+
+## Em foco
+
+- [x] Entregar o PerastroLib em produção numa escola real
+- [ ] Reserva de obras e exportação de relatórios no PerastroLib
+- [ ] Aprofundar em Java e arquitetura de backend
+- [ ] Mais projetos de dados com ETL e BI
+
+<br/>
+
+<div align="center">
+
+**Quer conversar sobre projetos, estágio ou colaboração?** Me chama por e-mail.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B1E3F,50:5B0A1E,100:2A0610&height=110&section=footer" alt="" />
 
 </div>
