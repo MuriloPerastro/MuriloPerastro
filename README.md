@@ -82,22 +82,7 @@ Sistema de gestão de biblioteca escolar, **implantado em novembro de 2026** no 
 </a>
 
 </td>
-<td align="center" width="50%">
 
-### API de Finanças Pessoais 🚧
-
-*Em andamento.* API REST para controle de receitas e despesas por categoria, com dashboard.
-
-**Java · Spring Boot · JPA · PostgreSQL**
-
-<a href="https://github.com/MuriloPerastro/Payrastro">
-<img alt="Ver API de Finanças" src="https://img.shields.io/badge/Visualizar%20Projeto-721C2C?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
 
 ### AgendaCorte
 
